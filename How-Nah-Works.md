@@ -1,4 +1,3 @@
-# How nah works
 ## Detection
 Nah's detection of ads is handled by Regex. I'm definitely no master with regex though i've tried
 to make them as accurate as i can do with my limited knowledge.
