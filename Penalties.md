@@ -21,8 +21,7 @@ Likewise removing Penalties works with `Remove` adding is `Add` but here you nee
 
 Valid `PenaltyTypes` are 
 ```
-none => No Penalty (duno why you would want this but its there)
-Info => InfoMessage
+nothing => No Penalty (just delete & the Message)
 Warn => WarnMessage
 Kick => Kick the user
 Ban  => Ban the user
