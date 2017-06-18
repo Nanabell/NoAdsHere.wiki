@@ -28,5 +28,5 @@ Ban  => Ban the user
 ```
 
 `Required Points` are the amount of Points a user must have for this Penalty to be Executed.
-`auto-delete` is true or false. if set to `true` nah will delete the penalty messages after an hour automatically
+`auto-delete` is true or false. if set to `true` nah will delete the penalty messages after an hour automatically  
 The `Message` Parameter is optional and can be provided if you don't like the default Message of a Penalty
