@@ -1,3 +1,7 @@
+**!THIS WIKI MIGHT BE OUT OF DATE!**. I dont update this regularly  
+Join my Discord for live Support  
+[![Join NAH Center](https://discordapp.com/api/guilds/327183533460422716/embed.png?style=banner2)](https://discord.gg/tpqt4My)
+
 ## Introduction
 Welcome to the Wiki of NoAdsHere or nah for short. In this little section i want to introduce myself aswell make
 my Intention with nah clear. My name is Marlon, im 19 years old and i recently finished my technical college.
